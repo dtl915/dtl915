@@ -18,7 +18,7 @@ I like building things other people can actually use, and I got into CS through 
 | Project | What it is | Stack |
 |---|---|---|
 | [Reddit Clone (backend)](https://github.com/dtl915/Reddit_Clone) | REST API for a Reddit-style forum: accounts, communities, posts, nested comments, voting. JWT auth, pytest suite on an isolated Postgres DB, CI in GitHub Actions | Flask, PostgreSQL, SQLAlchemy, Alembic, pytest |
-| [Irminsul](https://github.com/dtl915/Irminsul) | CSC207 team project (3 people): JavaFX desktop study app that uses an LLM to turn a topic into a concept graph you expand, track mastery on, and ask questions about. I owned 5 of the 14 use cases, the graph entities, most of the GUI, and the CI | Java, JavaFX, SQLite, JUnit 5, GitHub Actions |
+| [Irminsul](https://github.com/dtl915/Irminsul) | 3-person team project: JavaFX desktop study app that uses an LLM to turn a topic into a concept graph you expand, track mastery on, and ask questions about. I owned 5 of the 14 use cases, the graph entities, most of the GUI, and the CI | Java, JavaFX, SQLite, JUnit 5, GitHub Actions |
 | [StoryForge](https://devpost.com/software/story-forge-ya5pmb) | GenAI Genesis hackathon (4-person team): AI interactive-fiction platform with a multi-agent LLM design and content-safety filtering | GPT-4o, IBM watsonx.ai, Docker, IBM Code Engine |
 
 <details>
