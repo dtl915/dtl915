@@ -8,10 +8,10 @@ I like building things other people can actually use, and I got into CS through 
 ## 💼 Experience
 
 **Software Engineering Intern · Advanced Systems Development Co., Ltd. (ASDC)** · Beijing · Jun – Jul 2026
-- Sole engineer on a knowledge-graph platform, built end to end: document ingestion → LLM extraction → graph → web UI
+- Sole engineer on a knowledge-graph platform, reporting to the project manager; designed and built it from document ingestion through LLM extraction to the web UI
 - Ingestion pipeline for text, PDF, OFD, scanned images and audio (PyMuPDF, EasyOFD, PaddleOCR, Whisper)
 - Schema-constrained LLM extraction (Qwen via LangChain) into Neo4j; FastAPI + React/TypeScript front end with interactive graph exploration
-- Wrote the deployment and handover docs for the client's operations team
+- Wrote the deployment and handover docs; the client's operations team deploys it on their internal network
 
 ## 🚀 Projects
 
