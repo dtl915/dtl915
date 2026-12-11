@@ -1,26 +1,49 @@
-# Hi, I'm Harry Duan 👋
+# Hi, I'm Harry (Tianle Duan) 👋
 
-## About Me
-University of Toronto St George Campus Computer Science student.
-Preparing for Summer 2026 SWE internships. 
-Passionate about building useful applications and learning new technologies.
+Computer Science Specialist student at the **University of Toronto (St. George)**, in the ASIP co-op stream.
+I like building things other people can actually use, and I got into CS through competitive programming.
 
-## 🔧 Skills
-- **Languages:** Python, C++
-- **Core Strengths:** Algorithm Design, Data Structures, Competitive Programming, OOP
-- **Web Development:** Flask, Web Scraping (BeautifulSoup)
-- **Databases:** MySQL
-- **GUI Development:** Tkinter
-- **Tools & Platforms:** Git, VS Code
-- **Currently Learning:** Linux, Command Line, Web Development
+🔭 Looking for a **Summer 2027 software engineering internship** (4-month term).
+
+## 💼 Experience
+
+**Software Engineering Intern · Advanced Systems Development Co., Ltd. (ASDC)** · Beijing · Jun – Jul 2026
+- Sole engineer on a knowledge-graph platform, built end to end: document ingestion → LLM extraction → graph → web UI
+- Ingestion pipeline for text, PDF, OFD, scanned images and audio (PyMuPDF, EasyOFD, PaddleOCR, Whisper)
+- Schema-constrained LLM extraction (Qwen via LangChain) into Neo4j; FastAPI + React/TypeScript front end with interactive graph exploration
+- Wrote the deployment and handover docs for the client's operations team
 
 ## 🚀 Projects
-- [Flashcard App](https://github.com/dtl915/flashcard-app) — A Python app for studying with spaced repetition
-- [Weather App](https://github.com/dtl915/weather-app) — Fetches and displays weather data from an API
-- [Tetris](https://github.com/dtl915/tetris) — Classic Tetris game built in Python
-- [Dino Run](https://github.com/dtl915/dino-run) — Chrome dinosaur game clone
 
-## 📫 How to Reach Me
+| Project | What it is | Stack |
+|---|---|---|
+| [Reddit Clone (backend)](https://github.com/dtl915/Reddit_Clone) | REST API for a Reddit-style forum: accounts, communities, posts, nested comments, voting. JWT auth, pytest suite on an isolated Postgres DB, CI in GitHub Actions | Flask, PostgreSQL, SQLAlchemy, Alembic, pytest |
+| [Irminsul](https://github.com/dtl915/Irminsul) | CSC207 team project (3 people): JavaFX desktop study app that uses an LLM to turn a topic into a concept graph you expand, track mastery on, and ask questions about. I owned 5 of the 14 use cases, the graph entities, most of the GUI, and the CI | Java, JavaFX, SQLite, JUnit 5, GitHub Actions |
+| [StoryForge](https://devpost.com/software/story-forge-ya5pmb) | GenAI Genesis hackathon (4-person team): AI interactive-fiction platform with a multi-agent LLM design and content-safety filtering | GPT-4o, IBM watsonx.ai, Docker, IBM Code Engine |
+
+<details>
+<summary>Earlier projects</summary>
+
+- [Flashcard App](https://github.com/dtl915/flashcard-app): vocabulary flashcards, imports YouDao Dictionary word lists
+- [Weather App](https://github.com/dtl915/weather-app): look up a city's historical weather on a given day
+- [Tetris](https://github.com/dtl915/tetris) and [Dino Run](https://github.com/dtl915/dino-run): games in Python with my own UI
+
+</details>
+
+## 🔧 Tech
+
+- **Languages:** Python, Java, C++, JavaScript/TypeScript, SQL, Cypher
+- **Backend & Web:** Flask, FastAPI, React, JavaFX
+- **Databases:** PostgreSQL, Neo4j, MySQL
+- **AI / Data:** LLM integration, OCR pipelines, speech-to-text, knowledge graphs
+- **Tools:** Git, GitHub Actions, Docker, Linux, IBM Cloud
+
+## 🏆 Competitive Programming
+
+- USACO Silver (Jan 2024)
+- LeetCode contest rating 1850+ ([profile](https://leetcode.com/u/HarryDuan))
+
+## 📫 Contact
+
 - Email: harry.duan@mail.utoronto.ca
 - LinkedIn: [Tianle Duan](https://linkedin.com/in/tianle-duan)
-
